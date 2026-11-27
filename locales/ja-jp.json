@@ -1,4 +1,6 @@
 {
+  "STMemoryBooks_OnlyLatestMemoryEnabled": "最新のメモリのみを有効にする",
+  "STMemoryBooks_OnlyLatestMemoryEnabledDesc": "新しいメモリを保存すると、保存先のロアブック内の古いメモリをすべて無効にします。他のチャットのメモリも対象です。他のエントリと統合済みの要約は変更しません。無効なメモリは統合の対象外になります。このオプションをオフにしても再び有効にはなりません。",
   "STMemoryBooks_TopicalClip_IncludeHiddenMessages": "非表示のメッセージも使用する",
   "STMemoryBooks_Clip_FormatRequired": "形式には{{CONTENT}}を1回だけ含めてください。",
   "STMemoryBooks_CombineClips_PromptRequired": "クリップ結合プロンプトには{{SOURCE_CLIPS}}を1回だけ含めてください。",

@@ -1,4 +1,6 @@
 {
+  "STMemoryBooks_OnlyLatestMemoryEnabled": "Nur die neueste Erinnerung aktiviert lassen",
+  "STMemoryBooks_OnlyLatestMemoryEnabledDesc": "Beim Speichern einer neuen Erinnerung werden alle älteren Erinnerungen im Ziel-Lorebook deaktiviert, auch aus anderen Chats. Andere Einträge und konsolidierte Zusammenfassungen bleiben unverändert. Deaktivierte Erinnerungen werden von der Konsolidierung ausgeschlossen. Das Ausschalten dieser Option aktiviert sie nicht wieder.",
   "STMemoryBooks_TopicalClip_IncludeHiddenMessages": "Auch versteckte Nachrichten verwenden",
   "STMemoryBooks_Clip_FormatRequired": "Das Format muss {{CONTENT}} genau einmal enthalten.",
   "STMemoryBooks_CombineClips_PromptRequired": "Der Prompt zum Zusammenführen muss {{SOURCE_CLIPS}} genau einmal enthalten.",

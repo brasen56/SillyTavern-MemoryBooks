@@ -23,7 +23,7 @@ import {
 } from './memoryRegeneration.js';
 import { getRequestHeaders, eventSource, event_types } from '../../../../script.js';
 import { SIDE_PROMPT_HISTORY_KEY, formatSidePromptVersionTitle, resolveSidePromptHistory, validateSidePromptHistoryRequest } from './sidePromptHistory.js';
-import { fingerprintRollbackEntry } from './memoryRollback.js';
+import { fingerprintRollbackEntry, isRollbackBaseMemory } from './memoryRollback.js';
 
 const MODULE_NAME = 'STMemoryBooks-AddLore';
 
@@ -608,7 +608,25 @@ export async function addMemoryToLorebook(memoryResult, lorebookValidation, opti
         if (options.applyCharacterFilters === false || isCharacterAwarenessDisabled({}, effectiveMemoryResult.metadata)) {
             delete newEntry.characterFilter;
         }
-        await saveWorldInfo(lorebookValidation.name, lorebookValidation.data, true);
+        const previousMemoryStates = [];
+        if (settings.moduleSettings?.onlyLatestMemoryEnabled === true) {
+            for (const entry of Object.values(lorebookValidation.data.entries || {})) {
+                if (entry === newEntry || !isRollbackBaseMemory(entry) || entry.STMB_sidePromptHistory || entry.STMB_sidePromptRegeneration) continue;
+                previousMemoryStates.push({ entry, hadDisable: Object.hasOwn(entry, 'disable'), disable: entry.disable });
+                entry.disable = true;
+            }
+            newEntry.disable = false;
+        }
+        try {
+            await saveWorldInfo(lorebookValidation.name, lorebookValidation.data, true);
+        } catch (error) {
+            // Do not leave older memories disabled in the cache if saving rejects.
+            for (const { entry, hadDisable, disable } of previousMemoryStates) {
+                if (hadDisable) entry.disable = disable;
+                else delete entry.disable;
+            }
+            throw error;
+        }
 
         if (options.showNotification !== false && settings.moduleSettings?.showNotifications !== false) {
             toastr.success(

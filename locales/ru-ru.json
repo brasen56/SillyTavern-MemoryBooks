@@ -1,4 +1,6 @@
 {
+  "STMemoryBooks_OnlyLatestMemoryEnabled": "Оставлять включённой только самую новую память",
+  "STMemoryBooks_OnlyLatestMemoryEnabledDesc": "При сохранении новой памяти все предыдущие памяти в целевом лорбуке отключаются, в том числе из других чатов. Остальные записи и консолидированные сводки не изменяются. Отключённые памяти исключаются из консолидации. Выключение этой настройки не включает их снова.",
   "STMemoryBooks_TopicalClip_IncludeHiddenMessages": "Также использовать скрытые сообщения",
   "STMemoryBooks_Clip_FormatRequired": "Формат должен содержать {{CONTENT}} ровно один раз.",
   "STMemoryBooks_CombineClips_PromptRequired": "Запрос объединения должен содержать {{SOURCE_CLIPS}} ровно один раз.",

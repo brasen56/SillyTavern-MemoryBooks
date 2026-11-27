@@ -1,4 +1,6 @@
 {
+  "STMemoryBooks_OnlyLatestMemoryEnabled": "Kekalkan hanya memori terkini aktif",
+  "STMemoryBooks_OnlyLatestMemoryEnabledDesc": "Apabila memori baharu disimpan, nyahaktifkan semua memori lama dalam buku legenda destinasi, termasuk daripada sembang lain. Entri lain dan ringkasan yang disatukan tidak berubah. Memori yang dinyahaktifkan dikecualikan daripada penyatuan. Mematikan pilihan ini tidak mengaktifkannya semula.",
   "STMemoryBooks_TopicalClip_IncludeHiddenMessages": "Gunakan juga mesej tersembunyi",
   "STMemoryBooks_Clip_FormatRequired": "Format mesti mengandungi {{CONTENT}} tepat sekali.",
   "STMemoryBooks_CombineClips_PromptRequired": "Prompt Gabung Klip mesti mengandungi {{SOURCE_CLIPS}} tepat sekali.",

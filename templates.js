@@ -278,6 +278,11 @@ export const generalSettingsTemplate = Handlebars.compile(`
         </label>
         <small class="opacity50p" data-i18n="STMemoryBooks_AllowSceneOverlapDesc">Check this box to skip checking for overlapping memories/scenes.</small>
         <label class="checkbox_label">
+            <input type="checkbox" id="stmb-only-latest-memory-enabled" {{#if onlyLatestMemoryEnabled}}checked{{/if}}>
+            <span data-i18n="STMemoryBooks_OnlyLatestMemoryEnabled">Keep only the newest memory enabled</span>
+        </label>
+        <small class="opacity50p" data-i18n="STMemoryBooks_OnlyLatestMemoryEnabledDesc">When a new memory is saved, disable all older memories in the destination lorebook, including those from other chats. Other entries and consolidated summaries are unchanged. Disabled memories are excluded from consolidation. Turning this off does not re-enable them.</small>
+        <label class="checkbox_label">
             <input type="checkbox" id="stmb-refresh-editor" {{#if refreshEditor}}checked{{/if}}>
             <span data-i18n="STMemoryBooks_RefreshEditor">Refresh lorebook editor after adding memories</span>
         </label>

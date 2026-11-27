@@ -1,4 +1,6 @@
 {
+  "STMemoryBooks_OnlyLatestMemoryEnabled": "Ne garder que la mémoire la plus récente activée",
+  "STMemoryBooks_OnlyLatestMemoryEnabledDesc": "Lors de l’enregistrement d’une nouvelle mémoire, toutes les anciennes mémoires du lorebook de destination sont désactivées, y compris celles d’autres discussions. Les autres entrées et les résumés consolidés restent inchangés. Les mémoires désactivées sont exclues de la consolidation. Désactiver cette option ne les réactive pas.",
   "STMemoryBooks_TopicalClip_IncludeHiddenMessages": "Utiliser aussi les messages cachés",
   "STMemoryBooks_Clip_FormatRequired": "Le format doit contenir {{CONTENT}} une seule fois.",
   "STMemoryBooks_CombineClips_PromptRequired": "Le prompt de combinaison doit contenir {{SOURCE_CLIPS}} une seule fois.",

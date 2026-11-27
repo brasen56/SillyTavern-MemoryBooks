@@ -1,4 +1,6 @@
 {
+  "STMemoryBooks_OnlyLatestMemoryEnabled": "Manter apenas a memória mais recente ativada",
+  "STMemoryBooks_OnlyLatestMemoryEnabledDesc": "Ao salvar uma nova memória, desativa todas as memórias anteriores no lorebook de destino, inclusive as de outros chats. Outras entradas e resumos consolidados permanecem inalterados. Memórias desativadas são excluídas da consolidação. Desligar esta opção não as reativa.",
   "STMemoryBooks_TopicalClip_IncludeHiddenMessages": "Usar também mensagens ocultas",
   "STMemoryBooks_Clip_FormatRequired": "O formato deve conter {{CONTENT}} exatamente uma vez.",
   "STMemoryBooks_CombineClips_PromptRequired": "O prompt de combinação deve conter {{SOURCE_CLIPS}} exatamente uma vez.",

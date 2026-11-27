@@ -1,4 +1,6 @@
 {
+  "STMemoryBooks_OnlyLatestMemoryEnabled": "仅保持最新记忆启用",
+  "STMemoryBooks_OnlyLatestMemoryEnabledDesc": "保存新记忆时，禁用目标故事书中的所有旧记忆，包括来自其他聊天的记忆。其他条目和已整合的摘要保持不变。已禁用的记忆不会参与整合。关闭此选项不会重新启用旧记忆。",
   "STMemoryBooks_TopicalClip_IncludeHiddenMessages": "也使用隐藏的消息",
   "STMemoryBooks_Clip_FormatRequired": "格式必须恰好包含一次 {{CONTENT}}。",
   "STMemoryBooks_CombineClips_PromptRequired": "合并剪辑提示词必须恰好包含一次 {{SOURCE_CLIPS}}。",

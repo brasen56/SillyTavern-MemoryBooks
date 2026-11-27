@@ -608,6 +608,7 @@ const defaultSettings = {
     unhideBeforeMemory: false,
     topicalClipIncludeHiddenMessages: false,
     refreshEditor: true,
+    onlyLatestMemoryEnabled: false,
     maxTokens: DEFAULT_MAX_TOKENS,
     tokenWarningThreshold: 50000,
     defaultMemoryCount: 0,
@@ -11079,6 +11080,7 @@ async function buildSettingsTemplateData({ includeSidePromptSets = false } = {})
     unhideBeforeMemory: settings.moduleSettings.unhideBeforeMemory || false,
     topicalClipIncludeHiddenMessages: !!settings.moduleSettings.topicalClipIncludeHiddenMessages,
     refreshEditor: settings.moduleSettings.refreshEditor,
+    onlyLatestMemoryEnabled: settings.moduleSettings.onlyLatestMemoryEnabled === true,
     allowSceneOverlap: settings.moduleSettings.allowSceneOverlap,
     manualModeEnabled: settings.moduleSettings.manualModeEnabled,
     isGroupChat: memoryBooksContext.isGroupChat,
@@ -11521,6 +11523,12 @@ function setupSettingsEventListeners(popupInstance = currentPopupInstance) {
 
     if (e.target.matches("#stmb-refresh-editor")) {
       settings.moduleSettings.refreshEditor = e.target.checked;
+      saveSettingsDebounced();
+      return;
+    }
+
+    if (e.target.matches("#stmb-only-latest-memory-enabled")) {
+      settings.moduleSettings.onlyLatestMemoryEnabled = e.target.checked;
       saveSettingsDebounced();
       return;
     }
@@ -12096,6 +12104,9 @@ function persistMainPopupSettings(popupElement) {
   const refreshEditor =
     popupElement.querySelector("#stmb-refresh-editor")?.checked ??
     settings.moduleSettings.refreshEditor;
+  const onlyLatestMemoryEnabled =
+    popupElement.querySelector("#stmb-only-latest-memory-enabled")?.checked ??
+    (settings.moduleSettings.onlyLatestMemoryEnabled === true);
   const allowSceneOverlap =
     popupElement.querySelector("#stmb-allow-scene-overlap")?.checked ??
     settings.moduleSettings.allowSceneOverlap;
@@ -12241,6 +12252,11 @@ function persistMainPopupSettings(popupElement) {
 
   if (refreshEditor !== settings.moduleSettings.refreshEditor) {
     settings.moduleSettings.refreshEditor = refreshEditor;
+    hasChanges = true;
+  }
+
+  if (onlyLatestMemoryEnabled !== settings.moduleSettings.onlyLatestMemoryEnabled) {
+    settings.moduleSettings.onlyLatestMemoryEnabled = onlyLatestMemoryEnabled;
     hasChanges = true;
   }
 

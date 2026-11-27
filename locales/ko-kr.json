@@ -1,4 +1,6 @@
 {
+  "STMemoryBooks_OnlyLatestMemoryEnabled": "최신 메모리만 활성화",
+  "STMemoryBooks_OnlyLatestMemoryEnabledDesc": "새 메모리를 저장하면 대상 로어북의 모든 이전 메모리를 비활성화하며, 다른 채팅의 메모리도 포함됩니다. 다른 항목과 통합된 요약은 변경되지 않습니다. 비활성화된 메모리는 통합에서 제외됩니다. 이 옵션을 꺼도 이전 메모리가 다시 활성화되지는 않습니다.",
   "STMemoryBooks_TopicalClip_IncludeHiddenMessages": "숨겨진 메시지도 사용",
   "STMemoryBooks_Clip_FormatRequired": "형식에 {{CONTENT}}를 정확히 한 번 포함해야 합니다.",
   "STMemoryBooks_CombineClips_PromptRequired": "클립 합치기 프롬프트에 {{SOURCE_CLIPS}}를 정확히 한 번 포함해야 합니다.",
